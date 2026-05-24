@@ -1,0 +1,13 @@
+Campaign Name,Ad Set Name,Ad Name,Impressions,Reach,Amount Spent (USD),Clicks (All),CTR,CPM,CPC,Conversions,Cost per Result,Purchase ROAS (Return on Ad Spend),Frequency,Date
+Summer Sale,Summer-US-Women,AdA-Women-V3,12450,8900,186.75,324,2.60,15.00,0.58,12,15.56,1.20,1.40,2026-05-20
+Summer Sale,Summer-US-Women,AdA-Women-V3-Prev,15800,10200,189.60,553,3.50,12.00,0.34,18,10.53,3.10,1.55,2026-05-13
+Summer Sale,Summer-US-Men,AdB-Men-V2,22000,14500,242.00,594,2.70,11.00,0.41,28,8.64,3.20,1.52,2026-05-20
+Summer Sale,Summer-US-Men,AdB-Men-V2-Prev,19500,12800,214.50,507,2.60,11.00,0.42,24,8.94,3.00,1.52,2026-05-13
+Summer Sale,Winter-Collection,AdC-Winter,8500,6200,153.00,128,1.51,18.00,1.20,2,76.50,0.80,1.37,2026-05-20
+Summer Sale,Winter-Collection,AdC-Winter-Prev,9200,6800,138.00,184,2.00,15.00,0.75,6,23.00,1.80,1.35,2026-05-13
+Brand Campaign,Brand-Awareness,AdD-Brand,45000,32000,135.00,540,1.20,3.00,0.25,15,9.00,4.50,1.41,2026-05-20
+Brand Campaign,Brand-Awareness,AdD-Brand-Prev,42000,30000,126.00,504,1.20,3.00,0.25,14,9.00,4.60,1.40,2026-05-13
+Brand Campaign,New-Product-Test,AdE-New,6800,4500,122.40,156,2.29,18.00,0.78,5,24.48,1.50,45.11,2026-05-20
+Brand Campaign,New-Product-Test,AdE-New-Prev,7200,4800,86.40,180,2.50,12.00,0.48,8,10.80,2.80,1.50,2026-05-13
+Brand Campaign,Retargeting-Top,AdF-Retarget,3400,2100,61.20,92,2.71,18.00,0.67,4,15.30,1.80,7.62,2026-05-20
+Brand Campaign,Retargeting-Top,AdF-Retarget-Prev,3800,2300,57.00,106,2.79,15.00,0.54,6,9.50,2.50,1.65,2026-05-13
